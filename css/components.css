@@ -11,3 +11,9 @@
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; border: 1px solid transparent; border-radius: 6px; font: 600 12px var(--font-body); transition: transform .2s, background .2s, border-color .2s; }
 .btn-primary { background: var(--green); color: #171b13; }
 .btn-primary:hover { transform: translateY(-2px); background: #d7ff8d; }
+.avatar { display: grid; width: 68px; height: 68px; margin: 34px 0 18px; place-items: center; border: 1px solid #59634b; border-radius: 50%; background: #242a20; color: var(--green); font: 600 22px var(--font-display); }
+.availability { color: #a4ae98; font-size: 10px; }
+.card-profile-link { display: inline-flex; align-items: center; gap: 6px; color: var(--green); font-size: 11px; transition: gap .2s ease; }
+.card-profile-link:hover { gap: 10px; }
+.link-custom-effect { display: inline-flex; align-items: center; gap: 7px; color: var(--green); transition: gap .2s ease; }
+.link-custom-effect:hover { gap: 11px; }
