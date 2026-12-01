@@ -1,0 +1,14 @@
+.profile-page { background: radial-gradient(ellipse at 75% 16%, #c4f36a18, transparent 34%), var(--bg); }
+.profile-shell { width: min(900px, 88vw); margin: 0 auto; padding: 64px 0 36px; }
+.profile-hero { display: grid; grid-template-columns: 150px 1fr; gap: clamp(28px, 6vw, 70px); align-items: center; padding: 12px 0 58px; border-bottom: 1px solid var(--line); }
+.profile-avatar { display: grid; width: 140px; aspect-ratio: 1; place-items: center; border: 1px solid #566346; border-radius: 50%; background: linear-gradient(145deg, #293124, #171b16); box-shadow: 0 0 70px #c4f36a18; color: var(--green); font: 600 42px var(--font-display); }
+.profile-role { margin: 0 0 12px; color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
+.profile-hero h1 { margin-bottom: 16px; font-size: clamp(48px, 7vw, 76px); }
+.profile-bio { max-width: 520px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
+.profile-section { padding: 34px 0; border-bottom: 1px solid var(--line); }
+.profile-section h2 { margin: 0 0 16px; font: 600 24px var(--font-display); letter-spacing: -.7px; }
+.profile-section p, .profile-section li { color: var(--muted); font-size: 13px; line-height: 1.8; }
+.profile-section ul { display: grid; gap: 8px; margin: 0; padding-left: 19px; }
+.profile-section a { color: var(--green); }
+.profile-section a:hover { color: #e0ffae; }
+@media (max-width: 620px) { .profile-shell { padding-top: 40px; } .profile-hero { grid-template-columns: 1fr; gap: 25px; padding-bottom: 42px; } .profile-avatar { width: 105px; font-size: 32px; } .profile-hero h1 { letter-spacing: -3px; } }
