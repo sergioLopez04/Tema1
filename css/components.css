@@ -1,0 +1,13 @@
+/* Componentes compartidos del sistema visual DevDex */
+.developer-card { position: relative; overflow: hidden; min-height: 340px; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); transition: transform .25s, border-color .25s, background .25s; }
+.developer-card:hover { transform: translateY(-5px); border-color: #66794b; background: var(--surface-hover); }
+.card-top, .card-footer { display: flex; align-items: center; justify-content: space-between; }
+.card-index { color: #73796e; font-size: 9px; letter-spacing: 1.3px; }
+.card-role { margin-bottom: 8px; color: var(--green); font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
+.card-info h3 { margin-bottom: 8px; font: 600 23px var(--font-display); letter-spacing: -.6px; }
+.card-description { margin-bottom: 20px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
+.tag { display: inline-flex; align-items: center; padding: 5px 8px; border: 1px solid #343a31; border-radius: 4px; color: #b6bbae; font-size: 9px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; border: 1px solid transparent; border-radius: 6px; font: 600 12px var(--font-body); transition: transform .2s, background .2s, border-color .2s; }
+.btn-primary { background: var(--green); color: #171b13; }
+.btn-primary:hover { transform: translateY(-2px); background: #d7ff8d; }
